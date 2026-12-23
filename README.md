@@ -404,4 +404,4 @@ For routine local QA, prefer the installed `gemini` CLI where this repository as
 
 ## License
 
-MIT
+MITNC-1.0 — see [LICENSE](LICENSE).
