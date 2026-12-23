@@ -218,4 +218,4 @@ prodcraft/
 
 ## 许可证
 
-MIT
+MITNC-1.0 — 详见 [LICENSE](LICENSE)。
